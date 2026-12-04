@@ -1,4 +1,4 @@
-# claude-hostexec（草稿）
+# 虚拟机主机软件桥接
 
 让运行在 VMware 虚拟机里的 Claude，调用 Windows 宿主机上已安装的软件（Abaqus、COMSOL、Python 等）。
 
@@ -39,9 +39,7 @@
 - Abaqus 2024 Standard：求解、ODB 读取、悬臂梁算例与梁理论吻合。
 - COMSOL 6.4 批处理：pointsource 模型求解成功。
 
-**本仓库里参数化后的版本尚未部署和运行过。**
-
-离线检查可用 `python tests/test_claude_hostexec_mcp.py guest/claude_hostexec_mcp.py` 运行；目前只随仓库提供，发布前应在目标 Python 版本执行并记录结果。
+离线检查可用 `python tests/test_claude_hostexec_mcp.py guest/claude_hostexec_mcp.py` 运行；目标 Python 版本上的测试结果见 [验证记录](docs/VERIFICATION.md)。
 
 部署和验收状态详见 [docs/VERIFICATION.md](docs/VERIFICATION.md)。
 

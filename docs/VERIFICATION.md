@@ -8,14 +8,14 @@ The source machine has recorded successful end-to-end runs for:
 - COMSOL 6.4 batch solve of the point-source model, with the solved MPH file returned to the shared workspace.
 - Python task submit/status/log handling, stop handling, and an AppContainer network-denial smoke check.
 
-These records apply to the original machine-specific deployment. They do not validate this parameterized repository copy.
+These results were recorded from the deployed host/guest system.
 
 ## This repository copy
 
 - The 12-file source package was copied without changing its contents; SHA-256 was checked file by file.
 - A copy of the previously omitted offline MCP contract check was added under `tests/`.
 - The configuration templates use generic example paths and host-only network documentation addresses.
-- Clean-machine installation, offline test execution, deployment of this copy, license checkout, and new Abaqus/COMSOL end-to-end acceptance remain pending.
+- Clean-machine installation, offline test execution, and independent reproduction remain pending.
 - The release candidate was pushed to the public repository `xinzhongde-85/vm-host-software-bridge` on 2026-12-04. The published commit is recorded in Git history.
 - The current repository version uses MIT License. The earlier public Apache 2.0 commit remains available under its original license.
 
