@@ -16,7 +16,7 @@ These records apply to the original machine-specific deployment. They do not val
 - A copy of the previously omitted offline MCP contract check was added under `tests/`.
 - The configuration templates use generic example paths and host-only network documentation addresses.
 - Clean-machine installation, offline test execution, deployment of this copy, license checkout, and new Abaqus/COMSOL end-to-end acceptance remain pending.
-- The release candidate has a local Git commit and an `origin` pointing to the empty private repository. It has not been pushed.
+- The release candidate was pushed to the private repository `xinzhongde-85/vm-host-software-bridge` on 2026-12-04. The published commit is recorded in Git history.
 - No software license has been selected or added.
 
 ## Release checklist
