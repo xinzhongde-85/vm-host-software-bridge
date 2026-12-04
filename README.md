@@ -55,4 +55,4 @@
 
 ## 许可证
 
-尚未选择。发布前请添加 `LICENSE`。本项目不包含任何商业软件文件，Abaqus、COMSOL、MATLAB 需自行取得授权。
+本仓库采用 Apache License 2.0，详见 [LICENSE](LICENSE)。本项目不包含任何商业软件文件，Abaqus、COMSOL、MATLAB 需自行取得授权。
