@@ -16,8 +16,8 @@ These records apply to the original machine-specific deployment. They do not val
 - A copy of the previously omitted offline MCP contract check was added under `tests/`.
 - The configuration templates use generic example paths and host-only network documentation addresses.
 - Clean-machine installation, offline test execution, deployment of this copy, license checkout, and new Abaqus/COMSOL end-to-end acceptance remain pending.
-- The release candidate was pushed to the private repository `xinzhongde-85/vm-host-software-bridge` on 2026-12-04. The published commit is recorded in Git history.
-- Apache License 2.0 has been added as the repository's `LICENSE` file.
+- The release candidate was pushed to the public repository `xinzhongde-85/vm-host-software-bridge` on 2026-12-04. The published commit is recorded in Git history.
+- The current repository version uses MIT License. The earlier public Apache 2.0 commit remains available under its original license.
 
 ## Release checklist
 
@@ -25,4 +25,4 @@ These records apply to the original machine-specific deployment. They do not val
 2. Review `SECURITY.md` and confirm that the host account's accessible files and license settings are appropriate for VM-submitted code.
 3. Follow `docs/SETUP.md` in a disposable host/guest test environment and update any steps that do not work as written.
 4. Complete a new Abaqus solve + ODB read and a COMSOL solve using fresh task directories.
-5. The public repository is licensed under Apache License 2.0; third-party commercial software remains separately licensed.
+5. The current public repository version is licensed under MIT; third-party commercial software remains separately licensed.

@@ -55,4 +55,4 @@
 
 ## 许可证
 
-本仓库采用 Apache License 2.0，详见 [LICENSE](LICENSE)。本项目不包含任何商业软件文件，Abaqus、COMSOL、MATLAB 需自行取得授权。
+当前版本采用 MIT License，详见 [LICENSE](LICENSE)。此前公开的 Apache 2.0 版本仍按该版本附带的许可证提供。本项目不包含任何商业软件文件，Abaqus、COMSOL、MATLAB 需自行取得授权。
