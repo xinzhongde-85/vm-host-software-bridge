@@ -1,0 +1,44 @@
+{
+  "shares": {
+    "P": "C:\\HostExecShares\\reference_readonly",
+    "Q": "C:\\HostExecShares\\git_worktree",
+    "L": "C:\\HostExecShares\\work_l",
+    "M": "C:\\HostExecShares\\work_m",
+    "Z": "C:\\HostExecShares\\workspace"
+  },
+  "tools": {
+    "python312": "C:\\Python312\\python.exe",
+    "python313": "C:\\Python313\\python.exe",
+    "git_status": "C:\\Program Files\\Git\\cmd\\git.exe",
+    "gpu_query": "C:\\Windows\\System32\\nvidia-smi.exe",
+    "matlab_smoke": "C:\\Program Files\\MATLAB\\R2025b\\bin\\win64\\MATLAB.exe",
+    "abaqus_odb_smoke": "C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin\\SMALauncher.exe"
+  },
+  "worker_python": "C:\\Python312\\python.exe",
+  "worker_path": "C:\\Windows\\System32;C:\\Windows;C:\\Program Files\\Git\\cmd;C:\\Python312;C:\\Python313",
+  "abaqus_python": "C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin\\SMAPython.exe",
+  "git": {
+    "git_dir": "C:\\Repos\\main\\.git\\worktrees\\example",
+    "common_config": "C:\\Repos\\main\\.git\\config"
+  },
+  "application_versions": [
+    {
+      "name": "abaqus",
+      "label": "Abaqus 2024",
+      "path": "C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin\\SMALauncher.exe",
+      "marker": "C:\\SIMULIA\\Commands\\abq2024.bat"
+    },
+    {
+      "name": "matlab",
+      "label": "MATLAB R2025b",
+      "path": "C:\\Program Files\\MATLAB\\R2025b\\bin\\matlab.exe",
+      "marker": null
+    },
+    {
+      "name": "comsol",
+      "label": "COMSOL Multiphysics 6.4",
+      "path": "C:\\Program Files\\COMSOL\\COMSOL64\\Multiphysics\\bin\\win64\\comsol.exe",
+      "marker": null
+    }
+  ]
+}

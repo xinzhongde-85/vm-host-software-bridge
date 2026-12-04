@@ -1,0 +1,34 @@
+# local configuration
+host/hostexec.config.json
+host/host_software_profiles.json
+# keys and host identity
+*ed25519*
+*.pem
+*.pub
+*known_hosts*
+# captures, logs, backups
+*.pcap*
+*.etl
+*.log
+*.sddl*
+*.bak
+# solver files
+*.inp
+*.odb
+*.mph
+__pycache__/
+
+# Python and generated solver results
+*.py[cod]
+.venv/
+__pycache__/
+*.sta
+*.msg
+*.dat
+*.com
+*.prt
+*.sim
+*.lck
+*.mph.status
+*.odb_f
+*.rec

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "host_python312": {
+      "mode": "script",
+      "exe": "C:\\Python312\\python.exe",
+      "fixed_args": [
+        "-X",
+        "utf8"
+      ],
+      "timeout_seconds": 14400,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "path": "C:\\Windows\\System32;C:\\Windows;C:\\Python312;C:\\Program Files\\Git\\cmd",
+      "inherit_env": [
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
+        "APPDATA",
+        "LOCALAPPDATA"
+      ]
+    },
+    "host_python313": {
+      "mode": "script",
+      "exe": "C:\\Python313\\python.exe",
+      "fixed_args": [
+        "-X",
+        "utf8"
+      ],
+      "timeout_seconds": 14400,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "path": "C:\\Windows\\System32;C:\\Windows;C:\\Python313;C:\\Program Files\\Git\\cmd",
+      "inherit_env": [
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
+        "APPDATA",
+        "LOCALAPPDATA"
+      ]
+    },
+    "powershell51": {
+      "mode": "script",
+      "exe": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "fixed_args": [
+        "-NoLogo",
+        "-NoProfile",
+        "-NonInteractive",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File"
+      ],
+      "timeout_seconds": 7200,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "path": "C:\\Windows\\System32;C:\\Windows",
+      "inherit_env": [
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
+        "APPDATA",
+        "LOCALAPPDATA"
+      ]
+    },
+    "node24": {
+      "mode": "script",
+      "exe": "C:\\Program Files\\nodejs\\node.exe",
+      "fixed_args": [],
+      "timeout_seconds": 7200,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "path": "C:\\Windows\\System32;C:\\Windows;C:\\Program Files\\nodejs",
+      "inherit_env": [
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
+        "APPDATA",
+        "LOCALAPPDATA"
+      ]
+    },
+    "ffmpeg_legacy": {
+      "mode": "ffmpeg",
+      "exe": "C:\\Tools\\ffmpeg\\bin\\ffmpeg.exe",
+      "fixed_args": [],
+      "timeout_seconds": 28800,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "version_note": "Point this at your own FFmpeg build",
+      "path": "C:\\Windows\\System32;C:\\Windows;C:\\Tools\\ffmpeg\\bin",
+      "inherit_env": [
+        "USERPROFILE",
+        "TEMP",
+        "TMP"
+      ]
+    },
+    "abaqus_standard": {
+      "mode": "abaqus_solver",
+      "exe": "C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin\\SMALauncher.exe",
+      "reader_exe": "C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin\\SMAPython.exe",
+      "timeout_seconds": 86400,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "env": {
+        "ABA_DRIVERNAME": "abq2024.bat"
+      },
+      "path": "C:\\Windows\\System32;C:\\Windows;C:\\SIMULIA\\Commands;C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin;C:\\Python312;C:\\Program Files\\Git\\cmd",
+      "inherit_env": [
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "COMSPEC",
+        "NUMBER_OF_PROCESSORS",
+        "LM_LICENSE_FILE",
+        "ABAQUSLM_LICENSE_FILE",
+        "ABAQUS_BAT",
+        "SIMULIA_EXEC_PATH"
+      ]
+    },
+    "abaqus_explicit": {
+      "mode": "abaqus_solver",
+      "exe": "C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin\\SMALauncher.exe",
+      "reader_exe": "C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin\\SMAPython.exe",
+      "timeout_seconds": 86400,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "env": {
+        "ABA_DRIVERNAME": "abq2024.bat"
+      },
+      "path": "C:\\Windows\\System32;C:\\Windows;C:\\SIMULIA\\Commands;C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin;C:\\Python312;C:\\Program Files\\Git\\cmd",
+      "inherit_env": [
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "COMSPEC",
+        "NUMBER_OF_PROCESSORS",
+        "LM_LICENSE_FILE",
+        "ABAQUSLM_LICENSE_FILE",
+        "ABAQUS_BAT",
+        "SIMULIA_EXEC_PATH"
+      ]
+    },
+    "abaqus_python": {
+      "mode": "script",
+      "exe": "C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin\\SMAPython.exe",
+      "fixed_args": [],
+      "timeout_seconds": 14400,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "env": {
+        "ABA_DRIVERNAME": "abq2024.bat"
+      },
+      "path": "C:\\Windows\\System32;C:\\Windows;C:\\SIMULIA\\Commands;C:\\SIMULIA\\EstProducts\\2024\\win_b64\\code\\bin;C:\\Python312;C:\\Program Files\\Git\\cmd",
+      "inherit_env": [
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "COMSPEC",
+        "NUMBER_OF_PROCESSORS",
+        "LM_LICENSE_FILE",
+        "ABAQUSLM_LICENSE_FILE",
+        "ABAQUS_BAT",
+        "SIMULIA_EXEC_PATH"
+      ]
+    },
+    "comsol64_batch": {
+      "mode": "comsol_batch",
+      "exe": "C:\\Program Files\\COMSOL\\COMSOL64\\Multiphysics\\bin\\win64\\comsolbatch.exe",
+      "fixed_args": [
+        "-np",
+        "1"
+      ],
+      "timeout_seconds": 14400,
+      "execution_token": "standard_non_admin",
+      "network_policy": "local_subnet_only",
+      "path": "C:\\Windows\\System32;C:\\Windows;C:\\Program Files\\COMSOL\\COMSOL64\\Multiphysics\\bin\\win64",
+      "inherit_env": [
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "TEMP",
+        "TMP",
+        "LM_LICENSE_FILE",
+        "LMCOMSOL_LICENSE_FILE",
+        "COMSOL_LICENSE_FILE"
+      ]
+    }
+  }
+}
